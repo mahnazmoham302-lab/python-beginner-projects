@@ -3,6 +3,8 @@
 ## Repo layout
 
 ```
+#hey
+#hey 
 projects/      ~270 standalone beginner Python projects, one folder each
 web/           Next.js website + in-browser Python playground
 data/          static banner images
